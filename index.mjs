@@ -28,12 +28,13 @@ async function get(path, params) {
 
 async function quote(symbol) {
   const eod = await get('eod', { symbol });
-  const atr = await get('atr', { symbol, interval: '1day', time_period: 14, outputsize: 1 });
+  // a fresh listing has under 14 days of history: close only, no ATR
+  const atr = await get('atr', { symbol, interval: '1day', time_period: 14, outputsize: 1 }).catch(() => null);
 
   return {
     date: eod.datetime,
     close: Number(eod.close),
-    atr14: Number(Number(atr.values[0].atr).toFixed(4)),
+    atr14: atr ? Number(Number(atr.values[0].atr).toFixed(4)) : null,
     currency: eod.currency,
     exchange: eod.exchange,
   };

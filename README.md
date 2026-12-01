@@ -10,7 +10,7 @@ TWELVE_DATA_API_KEY=... node index.mjs --push   # and commit + push it
 
 Raw file for readers: `https://raw.githubusercontent.com/NRepeat/eod-prices/main/data/prices.json`
 
-`prices[symbol]` = `{ date, close, atr14, currency, exchange }`. A ticker that failed today keeps yesterday's
+`prices[symbol]` = `{ date, close, atr14, currency, exchange }`; `atr14` is null for a listing younger than 14 trading days. A ticker that failed today keeps yesterday's
 value with `stale: true`, and the reason is in `errors`. The free plan allows 8 requests a minute, so each
 ticker takes about 16 seconds.
 
