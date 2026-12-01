@@ -14,10 +14,7 @@ Raw file for readers: `https://raw.githubusercontent.com/NRepeat/eod-prices/main
 value with `stale: true`, and the reason is in `errors`. The free plan allows 8 requests a minute, so each
 ticker takes about 16 seconds.
 
-Schedule (server, after the US close):
+Schedule: pm2 (`pm2 start ecosystem.config.cjs`, `cron_restart` 23:30 Mon–Fri, server time). The key is read from the env file below.
 
-```cron
-30 23 * * 1-5  cd ~/eod-prices && set -a && . ~/.config/eod-prices/env && node index.mjs --push >> run.log 2>&1
-```
 
 The API key lives only on the server (`~/.config/eod-prices/env`, chmod 600), never in this repo.
