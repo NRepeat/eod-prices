@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-01T22:33:19.009Z",
+  "updatedAt": "2026-12-02T22:33:18.779Z",
   "prices": {
     "NVDA": {
-      "date": "2026-12-01",
-      "close": 156.63499,
-      "atr14": 12.0889,
+      "date": "2026-12-02",
+      "close": 151.83,
+      "atr14": 11.7575,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "ANT": {
-      "date": "2026-12-01",
-      "close": 110.75,
+      "date": "2026-12-02",
+      "close": 111.9,
       "atr14": null,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "VRT": {
-      "date": "2026-12-01",
-      "close": 202.78999,
-      "atr14": 16.6358,
+      "date": "2026-12-02",
+      "close": 203.050003,
+      "atr14": 16.0976,
       "currency": "USD",
       "exchange": "NYSE"
     },
     "MU": {
-      "date": "2026-12-01",
-      "close": 732,
-      "atr14": 65.7882,
+      "date": "2026-12-02",
+      "close": 719.51001,
+      "atr14": 64.4316,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "GEV": {
-      "date": "2026-12-01",
-      "close": 802.39001,
-      "atr14": 50.8073,
+      "date": "2026-12-02",
+      "close": 818.53003,
+      "atr14": 49.6188,
       "currency": "USD",
       "exchange": "NYSE"
     },
     "CEG": {
-      "date": "2026-12-01",
-      "close": 253.38,
-      "atr14": 12.7703,
+      "date": "2026-12-02",
+      "close": 261.14999,
+      "atr14": 12.6467,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "TSM": {
-      "date": "2026-12-01",
-      "close": 378.01001,
-      "atr14": 21.2681,
+      "date": "2026-12-02",
+      "close": 370.60999,
+      "atr14": 20.6639,
       "currency": "USD",
       "exchange": "NYSE"
     },
     "GOOGL": {
-      "date": "2026-12-01",
-      "close": 299.95999,
-      "atr14": 11.9809,
+      "date": "2026-12-02",
+      "close": 291.76001,
+      "atr14": 11.7808,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "AMZN": {
-      "date": "2026-12-01",
-      "close": 262.52499,
-      "atr14": 10.3475,
+      "date": "2026-12-02",
+      "close": 262.56,
+      "atr14": 10.0447,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "SPCX": {
-      "date": "2026-12-01",
-      "close": 137.485,
-      "atr14": 8.502,
+      "date": "2026-12-02",
+      "close": 139.88,
+      "atr14": 8.2522,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "WULF": {
-      "date": "2026-12-01",
-      "close": 12.74,
-      "atr14": 1.3327,
+      "date": "2026-12-02",
+      "close": 13.045,
+      "atr14": 1.3078,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "RCAT": {
-      "date": "2026-12-01",
-      "close": 2.5,
-      "atr14": 0.3793,
+      "date": "2026-12-02",
+      "close": 2.44,
+      "atr14": 0.3672,
       "currency": "USD",
       "exchange": "NASDAQ"
     }
