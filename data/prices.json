@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T22:33:18.531Z",
+  "updatedAt": "2026-12-25T22:33:18.693Z",
   "prices": {
     "NVDA": {
       "date": "2026-12-24",
       "close": 141.83,
-      "atr14": 8.5941,
+      "atr14": 8.5946,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
@@ -25,7 +25,7 @@
     "MU": {
       "date": "2026-12-24",
       "close": 760.19,
-      "atr14": 56.4776,
+      "atr14": 56.498,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
@@ -60,14 +60,14 @@
     "AMZN": {
       "date": "2026-12-24",
       "close": 274.20999,
-      "atr14": 7.1962,
+      "atr14": 7.1984,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
     "SPCX": {
       "date": "2026-12-24",
       "close": 155.14999,
-      "atr14": 7.0111,
+      "atr14": 7.0109,
       "currency": "USD",
       "exchange": "NASDAQ"
     },
